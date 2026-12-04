@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T20:36:24.461Z",
+  "generated_at": "2026-12-04T18:36:15.676Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -245,6 +245,17 @@
       "last_pushed_at": "2026-11-17T20:36:23.730Z",
       "language": "python",
       "lines": 84
+    },
+    "math:44": {
+      "kind": "math",
+      "id": "44",
+      "title": "Class Imbalance and Proper Scoring",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/44",
+      "path": "math/0044-class-imbalance-and-proper-scoring",
+      "first_solved_at": "2026-12-04T18:36:14.972Z",
+      "last_pushed_at": "2026-12-04T18:36:14.972Z"
     }
   }
 }
